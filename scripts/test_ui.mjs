@@ -17,6 +17,8 @@ try{
   await page.locator('#fragment').selectOption('1');assert.equal(await submit(),output);
   assert.match(await submit('POST /echo HTTP/1.1\nHost: local\nContent-Length: 5\nConnection: close\n\nhello'),/hello$/);
   await submit('GET / HTTP/1.1\nHost: local\nContent-Length: 0\nContent-Length: 0\n\n');assert.match(await page.locator('#output').textContent(),/400/);
+  assert.match(await submit('HEAD / HTTP/1.1\nHost: local\nAccept-Encoding: gzip\nConnection: close\n\n'),/HEAD response: headers only/);
+  const pipelined=await submit('GET / HTTP/1.1\nHost: local\nAccept-Encoding: gzip\n\nGET / HTTP/1.1\nHost: local\nAccept-Encoding: gzip\nConnection: close\n\n');assert.match(pipelined,/Response 2/);assert.equal((pipelined.match(/Independently decoded/g)||[]).length,2);
   await submit(config.example);
  }else if(config.repo==='resp-cache'){
   assert.match(await submit(),/OK/);assert.match(await submit('["GET","greeting"]'),/hello/);

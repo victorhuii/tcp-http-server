@@ -5,7 +5,7 @@
   "sha256": {
     "browser/404.html": "17e979e5e42089c8387ae30ee2f3db37a4924d91461f23642b4d5da30517f2a2",
     "browser/EMSCRIPTEN_LICENSE.txt": "620a78084fc7ca97c0b5dea9abf891f3ffcadfdbf305276f099c9c4e12fc1d86",
-    "browser/app.mjs": "2687517f5573212511a6c08461b90fdb615d6fdab19eae716cace65fe56ea664",
+    "browser/app.mjs": "24818460c51102289cb239a4272735e6d26d88f658d962a68098414b93eefdbb",
     "browser/bridge.c": "7021576758c1da7515f9addce09f7b6ca685e9dca7e140464541256b99e50934",
     "browser/config.json": "7a5e3c92923af31c47448daa966c159379b32c21c4efe78ec853b30ad899ddfc",
     "browser/engine.mjs": "e21e34c62af8127bc821ed337e71f46e5ba2d0110e1f1415b2d92497f1c25834",
@@ -18,9 +18,10 @@
     "scripts/compile_browser.py": "1b72901fb48524ecf19028a2fa81ad3865422ce2037e1cbbf8bf9c0bb308caf8",
     "scripts/record_proof.py": "ab7ba4b6a12a6226bc96e5b0c145511b0a0c75aa1d1fcdca8ddf7af8d913549e",
     "scripts/test_browser.mjs": "13204212a5fbe8a28f7724d9f2faef3b73e0e3eecd2c5e297a96511db340b97d",
-    "scripts/test_ui.mjs": "0f96d8dc41bbcb1e44289b5ca3212a2ed2ecc68f8686bb35c654ca4e2711080c",
+    "scripts/test_ui.mjs": "23994d02bc49106d0de284ad105fa145d8802b9185026b70b9834d295151332a",
     "src/gzip.c": "afd86f6f5c89752916d0c1a728d62964c4b12fa4bf3d373f9643cfe96d3b7a2d",
     "src/gzip.h": "91243499739215c5bfd49a36b6d1515eae1ba9d43a0d72aa7545fa50da47c81d",
-    "src/server.c": "5849fc0f1463d56fbfad17cca6c20050c55be061846c85ce4e9f91d6b1f1c621"
+    "src/server.c": "5849fc0f1463d56fbfad17cca6c20050c55be061846c85ce4e9f91d6b1f1c621",
+    "browser/http-output.mjs": "db7ae5d14983a87a9141705eb2ea6fdac46af9191df846a0cc22881bc0436f90"
   }
 }
