@@ -1,0 +1,11 @@
+Captured real local run; ephemeral port omitted.
+
+Request: GET / HTTP/1.1 (Host: localhost)
+Actual response:
+HTTP/1.1 200 OK
+Content-Length: 20
+Content-Type: application/octet-stream
+Connection: close
+Vary: Accept-Encoding
+
+raw tcp http server
