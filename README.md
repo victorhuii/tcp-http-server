@@ -4,7 +4,11 @@ A bounded pthread HTTP/1.1 server with a handwritten byte-stream parser and gzip
 
 [Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](docs/PORTFOLIO.md) · [Captured demo](docs/demo.txt)
 
-![Captured real run, rendered as a generated transcript figure](docs/assets/demo.png)
+[Live browser lab](https://tcp-http-server.pages.dev) · [Proof and screenshots](docs/PROOF.md) · [Deployment](docs/DEPLOYMENT.md)
+
+![Actual Chrome screenshot of the live C/WebAssembly lab](docs/assets/browser-demo.png)
+
+Runs the actual C request handler, keep-alive loop and handwritten gzip encoder. Socket reads/writes are in-memory byte streams with selectable fragmentation; it does not start native TCP listeners or pthreads.
 
 ## Build and run
 
@@ -38,4 +42,4 @@ Original implementation for this project; protocol and operating-system semantic
 - [DEFLATE](https://www.rfc-editor.org/rfc/rfc1951.html)
 - [gzip container](https://www.rfc-editor.org/rfc/rfc1952.html)
 
-MIT-licensed code. No upstream server, cache or shell implementation was copied. These native programs require OS sockets/processes and are not Cloudflare Pages applications.
+MIT-licensed code. No upstream server, cache or shell implementation was copied. The native executable requires POSIX APIs; the linked Cloudflare lab runs its C core through WebAssembly with the scope described above.

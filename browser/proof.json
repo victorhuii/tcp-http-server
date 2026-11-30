@@ -1,0 +1,26 @@
+{
+  "verified_at_utc": "2026-11-30T14:38:26.746673+00:00",
+  "toolchain": "Emscripten 7.0.1",
+  "evidence_scope": "Native integration tests on macOS; actual C WebAssembly behavior tests in Node. No native sockets, threads, or subprocesses in the browser.",
+  "sha256": {
+    "browser/404.html": "17e979e5e42089c8387ae30ee2f3db37a4924d91461f23642b4d5da30517f2a2",
+    "browser/EMSCRIPTEN_LICENSE.txt": "620a78084fc7ca97c0b5dea9abf891f3ffcadfdbf305276f099c9c4e12fc1d86",
+    "browser/app.mjs": "2687517f5573212511a6c08461b90fdb615d6fdab19eae716cace65fe56ea664",
+    "browser/bridge.c": "7021576758c1da7515f9addce09f7b6ca685e9dca7e140464541256b99e50934",
+    "browser/config.json": "7a5e3c92923af31c47448daa966c159379b32c21c4efe78ec853b30ad899ddfc",
+    "browser/engine.mjs": "e21e34c62af8127bc821ed337e71f46e5ba2d0110e1f1415b2d92497f1c25834",
+    "browser/engine.wasm": "1db41570e5fa6676963107ea284f3b5a90d05b8c58d734b99d07ff8a348262b0",
+    "browser/index.html": "5545f3d6ee28cbaacb1fe82ef9c18eca499293d0f8f1ced3a41a7115573363b4",
+    "browser/style.css": "01204a3f965d7f7722fec16685b122e875f84050df791b795e61cf0c0a3c6e14",
+    "browser/test-output.txt": "c90cc4b58ee236d5c2658d0b0697e0b736c612388752dfad7c0861772e977b73",
+    "browser/worker.mjs": "4edc23c698ce7d147f898c79ea34cbef49833b130fb1ac05ea7e82643bcdec27",
+    "scripts/build_site.py": "2f0c5f37ab24925587454939a48a1329ccd9d4d3f765436f730d54e89b485508",
+    "scripts/compile_browser.py": "1b72901fb48524ecf19028a2fa81ad3865422ce2037e1cbbf8bf9c0bb308caf8",
+    "scripts/record_proof.py": "ab7ba4b6a12a6226bc96e5b0c145511b0a0c75aa1d1fcdca8ddf7af8d913549e",
+    "scripts/test_browser.mjs": "13204212a5fbe8a28f7724d9f2faef3b73e0e3eecd2c5e297a96511db340b97d",
+    "scripts/test_ui.mjs": "0f96d8dc41bbcb1e44289b5ca3212a2ed2ecc68f8686bb35c654ca4e2711080c",
+    "src/gzip.c": "afd86f6f5c89752916d0c1a728d62964c4b12fa4bf3d373f9643cfe96d3b7a2d",
+    "src/gzip.h": "91243499739215c5bfd49a36b6d1515eae1ba9d43a0d72aa7545fa50da47c81d",
+    "src/server.c": "5849fc0f1463d56fbfad17cca6c20050c55be061846c85ce4e9f91d6b1f1c621"
+  }
+}

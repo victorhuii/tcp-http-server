@@ -1,0 +1,6 @@
+{
+  "repo": "tcp-http-server",
+  "title": "Raw TCP HTTP Server",
+  "description": "Send raw HTTP bytes through the original C request handler and gzip encoder.",
+  "example": "GET / HTTP/1.1\r\nHost: demo\r\nAccept-Encoding: gzip\r\nConnection: close\r\n\r\n"
+}

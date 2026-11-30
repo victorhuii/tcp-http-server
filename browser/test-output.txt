@@ -1,0 +1,17 @@
+Native integration checks (local macOS)
+$ make test
+python3 -m unittest discover -s tests -v
+test_concurrent_clients (test_server.Tests.test_concurrent_clients) ... ok
+test_fragmented_binary_echo_and_pipeline_keepalive (test_server.Tests.test_fragmented_binary_echo_and_pipeline_keepalive) ... ok
+test_gzip_interoperability_and_actual_compression (test_server.Tests.test_gzip_interoperability_and_actual_compression) ... ok
+test_head_followed_by_get (test_server.Tests.test_head_followed_by_get) ... ok
+test_reject_ambiguous_frames (test_server.Tests.test_reject_ambiguous_frames) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.422s
+
+OK
+
+WebAssembly core checks (Node)
+$ node scripts/test_browser.mjs
+tcp-http-server: 7 WebAssembly behavior checks passed (actual C core; Node runtime).
