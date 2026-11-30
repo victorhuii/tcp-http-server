@@ -31,6 +31,8 @@ class Tests(unittest.TestCase):
    s.sendall(b'HEAD / HTTP/1.1\r\nHost: x\r\n\r\nGET / HTTP/1.1\r\nHost: x\r\nConnection: close\r\n\r\n')
    with s.makefile('rb') as f:self.assertEqual(self.response(f,True)[0],200);self.assertEqual(self.response(f)[2],b'raw tcp http server\n')
  def test_reject_ambiguous_frames(self):
+  for port in ['invalid','-1','65536','999999999999999999999999']:
+   self.assertEqual(subprocess.run([str(ROOT/'build/server'),port],capture_output=True).returncode,2)
   for headers in [b'Host: x\r\nContent-Length: 1\r\nContent-Length: 1',b'Host: x\r\nHost: y',b'Host : x',b'X: y',b'Host: x\r\nContent-Length: -1',b'Host: x\r\nContent-Length: 65537',b'Host: x\r\nTransfer-Encoding: chunked']:
    with self.connect() as s:
     s.sendall(b'POST /echo HTTP/1.1\r\n'+headers+b'\r\n\r\n')
